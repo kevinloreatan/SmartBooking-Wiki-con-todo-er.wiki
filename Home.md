@@ -1,43 +1,48 @@
-# 🛠️ SmartBooking Solutions - Gestión de reservas para espacios de coworking
-**Módulo Programador de Aplicaciones para Móviles - Final Libre - 2026**
+# SmartBooking - Reservá tu sala de coworking, cuando y donde la necesites
+**Modulo programador de aplicaciones para moviles - Final Libre - 2026**
 
-## 🧾 Descripción
+## Descripción del Proyecto
 
-**SmartBooking Solutions** es una aplicación Android en Java para gestionar las reservas de un espacio de coworking (en esta etapa, una sola sala). Consume una API REST en Django REST Framework, con persistencia en MySQL y autenticación JWT.
+**SmartBooking Solutions** es una aplicación móvil desarrollada para facilitar la gestión de reservas de espacios de coworking, permitiendo a los usuarios organizar y administrar sus reservas desde dispositivos Android.
 
-Permite a los usuarios registrarse, iniciar sesión, administrar sus reservas (alta, consulta, modificación y cancelación) y editar su perfil. El administrador gestiona usuarios y todas las reservas. El diseño busca una experiencia simple, organizada y accesible, con validación de horarios y prevención de superposiciones.
+Actualmente, la gestión de espacios de coworking requiere organizar los horarios de utilización de las salas, registrar las reservas de los usuarios y evitar conflictos entre diferentes solicitudes. Una administración poco organizada puede generar superposiciones de horarios, dificultades para consultar la disponibilidad y problemas al momento de modificar o cancelar una reserva.
 
-[COMPLETAR: si se reutiliza un backend de Programador Web, pegar el enlace; si no, indicar que se construye la API mínima]
+Frente a esta problemática, SmartBooking Solutions propone una solución tecnológica que permite centralizar la gestión de reservas mediante una aplicación móvil conectada a un backend desarrollado con Django REST Framework. En esta etapa inicial se trabaja con una sola sala.
 
-## 📁 Repositorios
+La aplicación permite a los usuarios registrarse, iniciar sesión, consultar sus reservas, crear nuevas solicitudes, modificar sus datos personales y cancelar reservas existentes. Además, incorpora un rol de administrador que dispone de herramientas para gestionar los usuarios y las reservas del sistema.
 
-| Repositorio | Enlace |
-|-------------|--------|
-| Este repositorio de documentación | [COMPLETAR: URL] |
-| App móvil (oficial del examen) | [COMPLETAR: URL] |
-| Backend / API Django | [COMPLETAR: URL, o “convive en el mismo repo”] |
-| Web (Angular) o Django Admin | [COMPLETAR: URL, o “se usa Django Admin”] |
+La propuesta de valor de SmartBooking Solutions se basa en ofrecer una gestión organizada y segura de las reservas, incorporando características como el control de horarios, la prevención de reservas superpuestas y la diferenciación de permisos según el tipo de usuario.
 
-## 📎 Documentos externos
+De esta manera, la plataforma busca facilitar la administración de los espacios de coworking y ofrecer una experiencia sencilla, organizada y accesible para los usuarios.
 
-Todos los enlaces deben estar accesibles al menos en modo lectura para los docentes.
+## Tecnologías Utilizadas
 
-| Documento | Enlace |
-|-----------|--------|
-| Figma o maquetas | [COMPLETAR: URL, o “valen las capturas de Diseño”] |
-| Planilla de Test Cases | [COMPLETAR: URL] |
-| Matriz de trazabilidad | [COMPLETAR: URL] |
-| Videos de demostración | [COMPLETAR: URL] |
-| Release (APK) | [COMPLETAR: URL] |
-| Certificado Cisco (si se completó) | [COMPLETAR: URL o “no se adjunta”] |
-| Backend en HTTPS (deseable) | [COMPLETAR: URL o justificación del entorno local] |
-| Tablero Kanban | [COMPLETAR: URL] |
-| Documentación ABP | [COMPLETAR: URL] |
-| Póster | [COMPLETAR: URL] |
+- **Lenguaje de programación:** Java.
+- **Entorno de desarrollo:** Android Studio.
+- **Backend:** Django REST Framework (DRF).
+- **Gestor de base de datos:** MySQL Workbench.
+- **Comunicación con la API:** Retrofit o Volley.
+- **Autenticación:** JWT.
+- **Sistema de control de versiones:** Git y GitHub.
+- **Metodología de trabajo:** Scrum.
 
-## 👥 Equipo
+## Equipo de trabajo
 
 | Integrante | Rol |
-|------------|------|
+|------------|-----|
 | Kevin Cristofer Lorea Tannfeld | Scrum Master y Developer |
-| [COMPLETAR: si corresponde] | [COMPLETAR] |
+| [COMPLETAR: si corresponde] | [COMPLETAR: rol] |
+
+## Repositorios
+
+- Documentación y archivos de la Wiki: https://github.com/kevinloreatan/SmartBooking-Wiki-con-todo-er
+- App móvil (oficial del examen): [COMPLETAR: URL]
+- Backend / API: [COMPLETAR: URL, o “convive en el mismo repo”]
+
+## Documentación ABP
+
+Link: [COMPLETAR: URL]
+
+## Poster
+
+Link: [COMPLETAR: URL]
